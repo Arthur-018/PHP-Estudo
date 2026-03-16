@@ -15,7 +15,6 @@ $somaDeNotas += 7.5;
 $somaDeNotas += 5;
 
 
-
 $notaFilme = $somaDeNotas / 5;
 $planoPrime = true;
 $incluidoNoPlano = $planoPrime || $anoLancamento < 2020;
